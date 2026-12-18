@@ -1,5 +1,5 @@
 
-const API_BASE_URL = 'REPLACE_WITH_RENDER_BACKEND_URL';
+const API_BASE_URL = 'https://nature-tour-api.onrender.com';
 
 const form = document.querySelector('#resetForm');
 const message = document.querySelector('#resetMessage');

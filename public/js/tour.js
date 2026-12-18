@@ -1,5 +1,5 @@
 
-const API_BASE_URL = 'REPLACE_WITH_RENDER_BACKEND_URL';
+const API_BASE_URL = 'https://nature-tour-api.onrender.com';
 
 const $ = selector => document.querySelector(selector);
 const token = localStorage.getItem('northstar_token');
