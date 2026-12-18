@@ -1,0 +1,1 @@
+.account-grid{display:grid;grid-template-columns:minmax(280px,.8fr) 1.2fr;gap:36px}.account-grid h3{font:700 26px 'Playfair Display'}.account-grid hr{border:0;border-top:1px solid #aabbab;margin:28px 0}.account-grid .outline{margin-top:8px}@media(max-width:750px){.account-grid{grid-template-columns:1fr}}

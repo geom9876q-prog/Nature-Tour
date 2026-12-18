@@ -1,0 +1,146 @@
+.filters {
+  max-width: 760px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+
+.filters input,
+.filters select {
+  min-width: 105px;
+}
+
+#tourSearch {
+  min-width: 190px;
+}
+
+.tour-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.tour-gallery img {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.reset-page {
+  min-height: calc(100vh - 76px);
+  display: grid;
+  place-items: center;
+  padding: 48px 6vw;
+}
+
+.reset-card {
+  width: min(520px, 100%);
+  padding: clamp(24px, 5vw, 48px);
+  background: #fffdf8;
+}
+
+.reset-card h1 {
+  font-size: clamp(40px, 7vw, 64px);
+  line-height: 1;
+}
+
+.reset-card > p:not(.eyebrow) {
+  line-height: 1.7;
+  color: #53665e;
+}
+
+.reset-card form {
+  margin-top: 28px;
+}
+
+.admin-dashboard {
+  margin-top: 40px;
+  padding: clamp(20px, 4vw, 36px);
+  background: #fffdf8;
+}
+
+.admin-dashboard h3 {
+  margin: 8px 0 24px;
+  font: 700 30px 'Playfair Display', serif;
+}
+
+.admin-dashboard h4 {
+  margin: 28px 0 12px;
+  font: 700 20px 'Playfair Display', serif;
+}
+
+.admin-dashboard > label {
+  max-width: 420px;
+  margin: 20px 0;
+}
+
+.admin-table-wrap {
+  overflow-x: auto;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 13px;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 12px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.admin-table th {
+  font: 500 11px 'DM Mono', monospace;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+
+.admin-dashboard progress {
+  width: 100%;
+  accent-color: var(--ink);
+}
+
+.admin-dashboard #tourUploadMessage {
+  color: var(--ink);
+}
+
+textarea,
+form select {
+  border: 1px solid var(--line);
+  background: #fffdf8;
+  padding: 13px;
+  border-radius: 4px;
+  font: 13px Manrope, sans-serif;
+  color: var(--ink);
+}
+
+textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+#forgotLink {
+  justify-self: start;
+  color: var(--ink);
+  font-size: 13px;
+}
+
+@media (max-width: 750px) {
+  .filters {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+  }
+
+  #tourSearch {
+    min-width: 0;
+  }
+
+  .tour-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
