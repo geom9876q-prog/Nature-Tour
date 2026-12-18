@@ -1,3 +1,5 @@
+const API_BASE_URL = 'https://nature-tour-api.onrender.com';
+
 
 const $ = selector => document.querySelector(selector);
 
@@ -33,7 +35,7 @@ async function api(path, options = {}) {
     headers['Content-Type'] = 'application/json';
   }
 
-  const response = await fetch(`/api/v1${path}`, { ...options, headers });
+  const response = await fetch(`${API_BASE_URL}/api/v1${path}`, { ...options, headers });
   let data = {};
   if (response.status !== 204) {
     try {
