@@ -53,10 +53,7 @@ async function api(path, options = {}) {
 }
 
 function passwordFlowURL(path) {
-  const localHost = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
-  const useLocalBackend = location.protocol === 'file:' || (localHost && location.port !== '5000');
-  const backend = useLocalBackend ? 'http://localhost:5000' : '';
-  return `${backend}/api/v1${path}`;
+  return `${API_BASE_URL}/api/v1${path}`;
 }
 
 async function requestPasswordReset(email) {
@@ -411,7 +408,7 @@ async function uploadTourImages(event) {
   submitButton.disabled = true;
 
   const request = new XMLHttpRequest();
-  request.open('PATCH', `/api/v1/tours/${encodeURIComponent(tourId)}`);
+  request.open('PATCH', `${API_BASE_URL}/api/v1/tours/${encodeURIComponent(tourId)}`);
   request.setRequestHeader('Authorization', `Bearer ${state.token}`);
   request.upload.onprogress = uploadEvent => {
     if (uploadEvent.lengthComputable) {
