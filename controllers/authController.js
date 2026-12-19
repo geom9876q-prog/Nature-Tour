@@ -164,6 +164,7 @@ const forgotPassword = CatchAsync(async (req, res, next) => {
     });
 
   } catch (err) {
+    console.error('Password reset email failed:', err);
     user.passwordResetToken = undefined;
     user.passwordResetExpires = undefined;
 
